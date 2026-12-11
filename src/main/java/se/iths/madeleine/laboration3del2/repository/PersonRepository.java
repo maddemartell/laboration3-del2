@@ -1,4 +1,7 @@
 package se.iths.madeleine.laboration3del2.repository;
 
-public interface PersonRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import se.iths.madeleine.laboration3del2.model.Person;
+
+public interface PersonRepository extends JpaRepository<Person, Integer> {
 }
